@@ -1,0 +1,419 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SYSTEM PULSE — CORE</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="app">
+
+    <!-- SIDEBAR -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+            <div class="logo-icon">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+
+        <div class="sidebar-line"></div>
+
+        <nav class="navigation">
+
+            <button class="nav-btn active" data-page="core" title="Core">
+                ◈
+            </button>
+
+            <button class="nav-btn" data-page="telemetry" title="Telemetry">
+                ⌁
+            </button>
+
+            <button class="nav-btn" data-page="processes" title="Processes">
+                ▦
+            </button>
+
+            <button class="nav-btn" data-page="archive" title="Archive">
+                ◷
+            </button>
+
+        </nav>
+
+        <div class="sidebar-bottom">
+            <button class="nav-btn" data-page="settings" title="Settings">
+                ⚙
+            </button>
+
+            <div class="avatar">DV</div>
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+
+    <main class="main">
+
+        <header class="topbar">
+
+            <div class="brand">
+                SYSTEM<span>/</span>PULSE
+
+                <small>INTELLIGENCE LAYER 01</small>
+            </div>
+
+            <div class="topbar-right">
+
+                <div class="clock" id="clock">
+                    00:00:00
+                </div>
+
+                <div class="live-status">
+                    <span class="live-dot"></span>
+                    LIVE SIMULATION
+                </div>
+
+                <button class="command-button" id="commandButton">
+                    CTRL + K
+                    <span>COMMAND</span>
+                </button>
+
+            </div>
+
+        </header>
+
+
+        <!-- CORE PAGE -->
+
+        <section class="page active" id="core">
+
+            <div class="intro">
+
+                <div>
+
+                    <div class="eyebrow">
+                        <span></span>
+                        PERSONAL COMPUTING SYSTEM · ONLINE
+                    </div>
+
+                    <h1>
+                        Everything is<br>
+                        <em>connected.</em>
+                    </h1>
+
+                    <p>
+                        A living map of your machine.
+                        Every component has a pulse.
+                        Every signal tells a story.
+                    </p>
+
+                </div>
+
+                <div class="session">
+
+                    <span>SESSION ID</span>
+                    <strong>SP-7F2A-09C1</strong>
+
+                    <div></div>
+
+                    <span>LOCAL NODE · WINDOWS</span>
+
+                </div>
+
+            </div>
+
+
+            <!-- CENTRAL CORE -->
+
+            <section class="universe">
+
+                <div class="universe-grid"></div>
+
+                <div class="core-status">
+                    <span class="live-dot"></span>
+                    SYSTEM STABLE
+                    <strong id="health">98.4</strong>
+                </div>
+
+                <div class="orbit-label cpu-label">
+                    <span>PROCESSOR</span>
+                    <strong id="cpu">38</strong>
+                    <small>% LOAD</small>
+                </div>
+
+                <div class="orbit-label gpu-label">
+                    <span>GRAPHICS</span>
+                    <strong id="gpu">24</strong>
+                    <small>% LOAD</small>
+                </div>
+
+                <div class="orbit-label ram-label">
+                    <span>MEMORY</span>
+                    <strong id="ram">9.2</strong>
+                    <small>GB USED</small>
+                </div>
+
+                <div class="orbit-label temp-label">
+                    <span>THERMAL</span>
+                    <strong id="temp">56</strong>
+                    <small>°C CORE</small>
+                </div>
+
+                <canvas id="coreCanvas"></canvas>
+
+                <div class="core-caption">
+                    <span>CORE SIGNATURE</span>
+                    <strong>OMEN // 16-WD</strong>
+                    <small>i5-13420H · RTX 4050 · 16 GB</small>
+                </div>
+
+                <div class="coordinates">
+                    X 04.821 · Y 91.002 · Z 00.128
+                </div>
+
+            </section>
+
+
+            <!-- LOWER PANELS -->
+
+            <section class="dashboard">
+
+                <!-- TELEMETRY -->
+
+                <article class="panel telemetry-panel">
+
+                    <div class="panel-header">
+
+                        <div>
+                            <small>SIGNAL ANALYSIS / 001</small>
+                            <h2>Live telemetry</h2>
+                        </div>
+
+                        <span>LAST 60 SECONDS</span>
+
+                    </div>
+
+                    <canvas id="telemetryCanvas"></canvas>
+
+                    <div class="legend">
+                        <span>● CPU</span>
+                        <span>● GPU</span>
+                        <span>● MEMORY</span>
+                    </div>
+
+                </article>
+
+
+                <!-- SYSTEM INSIGHT -->
+
+                <article class="panel insight-panel">
+
+                    <div class="panel-header">
+
+                        <div>
+                            <small>MACHINE INTELLIGENCE / 002</small>
+                            <h2>System insight</h2>
+                        </div>
+
+                        <span class="insight-icon">✳</span>
+
+                    </div>
+
+                    <div class="insight-number">
+                        01 <small>/ 03</small>
+                    </div>
+
+                    <p id="insight">
+                        Your processor is operating in a balanced state.
+                        No abnormal load pattern detected.
+                    </p>
+
+                    <div class="insight-status">
+                        <span class="live-dot"></span>
+                        PATTERN RECOGNITION ACTIVE
+                    </div>
+
+                </article>
+
+
+                <!-- RESOURCE MATRIX -->
+
+                <article class="panel matrix-panel">
+
+                    <div class="panel-header">
+
+                        <div>
+                            <small>RESOURCE MATRIX / 003</small>
+                            <h2>Resource map</h2>
+                        </div>
+
+                        <span class="matrix-live">● STREAM</span>
+
+                    </div>
+
+                    <div class="resource">
+
+                        <span>CPU</span>
+
+                        <div class="resource-track">
+                            <span id="cpuBar"></span>
+                        </div>
+
+                        <strong id="cpuPercent">38%</strong>
+
+                    </div>
+
+                    <div class="resource">
+
+                        <span>GPU</span>
+
+                        <div class="resource-track">
+                            <span id="gpuBar"></span>
+                        </div>
+
+                        <strong id="gpuPercent">24%</strong>
+
+                    </div>
+
+                    <div class="resource">
+
+                        <span>RAM</span>
+
+                        <div class="resource-track">
+                            <span id="ramBar"></span>
+                        </div>
+
+                        <strong id="ramPercent">58%</strong>
+
+                    </div>
+
+                    <div class="resource">
+
+                        <span>VRAM</span>
+
+                        <div class="resource-track">
+                            <span id="vramBar"></span>
+                        </div>
+
+                        <strong id="vramPercent">35%</strong>
+
+                    </div>
+
+                    <div class="matrix-footer">
+                        DATA STREAM
+                        <strong>LOCAL CHANNEL</strong>
+                    </div>
+
+                </article>
+
+            </section>
+
+        </section>
+
+
+        <!-- OTHER PAGES -->
+
+        <section class="page secondary-page" id="telemetry">
+            <div class="page-heading">
+                <small>MODULE / 001</small>
+                <h1>Telemetry <em>Analysis.</em></h1>
+                <p>Detailed resource activity and sensor signals.</p>
+            </div>
+            <div class="panel secondary-panel">
+                <h2>Performance signals</h2>
+                <canvas id="detailCanvas"></canvas>
+            </div>
+        </section>
+
+        <section class="page secondary-page" id="processes">
+            <div class="page-heading">
+                <small>MODULE / 002</small>
+                <h1>Process <em>Universe.</em></h1>
+                <p>Explore the architecture of running processes.</p>
+            </div>
+            <div class="panel secondary-panel">
+                <h2>Process monitoring</h2>
+                <p>Process-level monitoring will be connected to the local system service in a future version.</p>
+            </div>
+        </section>
+
+        <section class="page secondary-page" id="archive">
+            <div class="page-heading">
+                <small>MODULE / 003</small>
+                <h1>Data <em>Archive.</em></h1>
+                <p>Historical performance data and system events.</p>
+            </div>
+            <div class="panel secondary-panel">
+                <h2>Session history</h2>
+                <p>Historical records will be stored in a future version.</p>
+            </div>
+        </section>
+
+        <section class="page secondary-page" id="settings">
+            <div class="page-heading">
+                <small>MODULE / 004</small>
+                <h1>System <em>Settings.</em></h1>
+                <p>Configure your monitoring environment.</p>
+            </div>
+            <div class="panel secondary-panel">
+                <h2>Configuration</h2>
+                <p>Monitoring interval: 2 seconds. Interface theme: Dark.</p>
+            </div>
+        </section>
+
+
+        <!-- COMMAND PALETTE -->
+
+        <div class="command-overlay" id="commandOverlay">
+
+            <div class="command-box">
+
+                <div class="command-header">
+                    SYSTEM COMMAND
+                    <button id="closeCommand">ESC</button>
+                </div>
+
+                <input
+                    type="text"
+                    id="commandInput"
+                    placeholder="Type a command..."
+                >
+
+                <div class="command-footer">
+                    ENTER TO EXECUTE
+                    <span>ESC TO CLOSE</span>
+                </div>
+
+            </div>
+
+        </div>
+
+        <footer>
+            <span>SYSTEM PULSE / EXPERIMENTAL BUILD 01</span>
+            <span>DESIGNED TO READ THE UNSEEN</span>
+            <span>SIMULATED SENSOR DATA</span>
+        </footer>
+
+    </main>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
+    
